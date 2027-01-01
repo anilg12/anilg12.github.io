@@ -182,41 +182,8 @@ const download = { tr: 'İndir', en: 'Download' }
 
 export const projects = [
   {
-    id: 'botopolis',
-    pid: '0x01',
-    name: 'Botopolis',
-    version: 'v1.0',
-    year: '2027',
-    platform: 'Android',
-    kind: { tr: '3D bulmaca oyunu · yakında Google Play’de', en: '3D puzzle game · coming to Google Play' },
-    tagline: {
-      tr: 'Robotları doğru sırayla raya gönder, blok blok kendi şehrini kur.',
-      en: 'Send the robots out in the right order and build your own city, block by block.',
-    },
-    desc: {
-      tr: 'Tek parmakla oynanan bir 3D bulmaca. Renkli blok taşıyan robotlar yarım kalmış binanın çevresindeki raya çıkar; sıra kendi rengindeyse bloğunu bırakır, değilse istasyona döner. İstasyon dolarsa bölümü kaybedersin. Tamamlanan her bina şehrine eklenir; sahilden neon merkeze beş bölge, kısa oturumlara göre tasarlandı.',
-      en: 'A one-finger 3D puzzle. Robots carrying coloured blocks ride the rail around a half-finished building; if their colour is next they drop the block, otherwise they return to the station. Let the station fill up and you lose the level. Every finished building joins your city, across five regions from the beach to a neon downtown, in short sessions.',
-    },
-    facts: [
-      { v: '100', k: { tr: 'bölüm', en: 'levels' } },
-      { v: '5', k: { tr: 'farklı bölge', en: 'distinct regions' } },
-      { v: '1', k: { tr: 'parmakla kontrol', en: 'finger to play' } },
-      { v: '2', k: { tr: 'dil · TR & EN', en: 'languages · TR & EN' } },
-    ],
-    stack: ['TypeScript', 'Three.js', 'Capacitor', 'GitHub Actions'],
-    media: {
-      type: 'clips',
-      clips: [
-        { src: 'media/projects/botopolis-play-{lang}', label: { tr: 'Oynanış', en: 'Gameplay' } },
-        { src: 'media/projects/botopolis-build-{lang}', label: { tr: 'Bina tamam', en: 'Building done' } },
-        { src: 'media/projects/botopolis-city-{lang}', label: { tr: 'Şehir', en: 'City' } },
-      ],
-    },
-    links: [],
-  },
-  {
     id: 'kevakib',
-    pid: '0x02',
+    pid: '0x01',
     name: 'Kevakib',
     version: 'v0.3',
     year: '2027',
@@ -245,6 +212,39 @@ export const projects = [
         { src: 'media/projects/kevakib-explore', label: { tr: 'Keşfet', en: 'Explore' } },
         { src: 'media/projects/kevakib-widgets-{lang}', label: { tr: 'Araçlar', en: 'Widgets' } },
         { src: 'media/projects/kevakib-tarot', label: 'Tarot' },
+      ],
+    },
+    links: [],
+  },
+  {
+    id: 'botopolis',
+    pid: '0x02',
+    name: 'Botopolis',
+    version: 'v1.0',
+    year: '2027',
+    platform: 'Android',
+    kind: { tr: '3D bulmaca oyunu · yakında Google Play’de', en: '3D puzzle game · coming to Google Play' },
+    tagline: {
+      tr: 'Robotları doğru sırayla raya gönder, blok blok kendi şehrini kur.',
+      en: 'Send the robots out in the right order and build your own city, block by block.',
+    },
+    desc: {
+      tr: 'Tek parmakla oynanan bir 3D bulmaca. Renkli blok taşıyan robotlar yarım kalmış binanın çevresindeki raya çıkar; sıra kendi rengindeyse bloğunu bırakır, değilse istasyona döner. İstasyon dolarsa bölümü kaybedersin. Tamamlanan her bina şehrine eklenir; sahilden neon merkeze beş bölge, kısa oturumlara göre tasarlandı.',
+      en: 'A one-finger 3D puzzle. Robots carrying coloured blocks ride the rail around a half-finished building; if their colour is next they drop the block, otherwise they return to the station. Let the station fill up and you lose the level. Every finished building joins your city, across five regions from the beach to a neon downtown, in short sessions.',
+    },
+    facts: [
+      { v: '100', k: { tr: 'bölüm', en: 'levels' } },
+      { v: '5', k: { tr: 'farklı bölge', en: 'distinct regions' } },
+      { v: '1', k: { tr: 'parmakla kontrol', en: 'finger to play' } },
+      { v: '2', k: { tr: 'dil · TR & EN', en: 'languages · TR & EN' } },
+    ],
+    stack: ['TypeScript', 'Three.js', 'Capacitor', 'GitHub Actions'],
+    media: {
+      type: 'clips',
+      clips: [
+        { src: 'media/projects/botopolis-play-{lang}', label: { tr: 'Oynanış', en: 'Gameplay' } },
+        { src: 'media/projects/botopolis-build-{lang}', label: { tr: 'Bina tamam', en: 'Building done' } },
+        { src: 'media/projects/botopolis-city-{lang}', label: { tr: 'Şehir', en: 'City' } },
       ],
     },
     links: [],
