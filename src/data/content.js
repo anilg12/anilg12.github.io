@@ -288,7 +288,7 @@ export const projects = [
     pid: '0x04',
     name: 'StockFlow',
     version: 'v1.0',
-    year: '2025',
+    year: '2025—2026',
     platform: 'Windows · Linux · macOS',
     kind: { tr: 'Stok & CRM · bitirme projesi', en: 'Inventory & CRM · capstone' },
     tagline: {
@@ -585,7 +585,7 @@ export const certificates = [
     id: 'pcap',
     title: 'Programming Essentials in Python (PCAP)',
     issuer: 'Cisco · OpenEDG',
-    date: '2023',
+    date: { tr: 'Oca 2024', en: 'Jan 2024' },
     desc: { tr: 'Python temelleri, modüller, istisna yönetimi ve nesne yönelimli programlama.', en: 'Python fundamentals, modules, exception handling and object-oriented programming.' },
     verify: null,
     pdf: 'certificates/PCAP_Programming_Essentials_in_Python_-_Anil_Gul.pdf',
