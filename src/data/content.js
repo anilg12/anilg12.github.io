@@ -442,9 +442,9 @@ export const projects = [
     media: {
       type: 'clips',
       clips: [
-        { src: 'media/projects/planveil-app', label: { tr: 'Uygulama', en: 'App' } },
-        { src: 'media/projects/planveil-scale-{lang}', label: { tr: 'Ölçek', en: 'Scale' } },
         { src: 'media/projects/planveil-sketch-{lang}', label: { tr: 'Çizim', en: 'Sketch' } },
+        { src: 'media/projects/planveil-scale-{lang}', label: { tr: 'Ölçü', en: 'Measure' } },
+        { src: 'media/projects/planveil-app', label: { tr: 'Uygulama', en: 'App' } },
       ],
     },
     links: [],
