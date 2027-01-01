@@ -182,8 +182,76 @@ const download = { tr: 'İndir', en: 'Download' }
 
 export const projects = [
   {
-    id: 'emberwise',
+    id: 'botopolis',
     pid: '0x01',
+    name: 'Botopolis',
+    version: 'v1.0',
+    year: '2027',
+    platform: 'Android',
+    kind: { tr: '3D bulmaca oyunu · yakında Google Play’de', en: '3D puzzle game · coming to Google Play' },
+    tagline: {
+      tr: 'Robotları doğru sırayla raya gönder, blok blok kendi şehrini kur.',
+      en: 'Send the robots out in the right order and build your own city, block by block.',
+    },
+    desc: {
+      tr: 'Tek parmakla oynanan bir 3D bulmaca. Renkli blok taşıyan robotlar yarım kalmış binanın çevresindeki raya çıkar; sıra kendi rengindeyse bloğunu bırakır, değilse istasyona döner. İstasyon dolarsa bölümü kaybedersin. Tamamlanan her bina şehrine eklenir; sahilden neon merkeze beş bölge, kısa oturumlara göre tasarlandı.',
+      en: 'A one-finger 3D puzzle. Robots carrying coloured blocks ride the rail around a half-finished building; if their colour is next they drop the block, otherwise they return to the station. Let the station fill up and you lose the level. Every finished building joins your city, across five regions from the beach to a neon downtown, in short sessions.',
+    },
+    facts: [
+      { v: '100', k: { tr: 'bölüm', en: 'levels' } },
+      { v: '5', k: { tr: 'farklı bölge', en: 'distinct regions' } },
+      { v: '1', k: { tr: 'parmakla kontrol', en: 'finger to play' } },
+      { v: '2', k: { tr: 'dil · TR & EN', en: 'languages · TR & EN' } },
+    ],
+    stack: ['TypeScript', 'Three.js', 'Capacitor', 'GitHub Actions'],
+    media: {
+      type: 'clips',
+      clips: [
+        { src: 'media/projects/botopolis-play-{lang}', label: { tr: 'Oynanış', en: 'Gameplay' } },
+        { src: 'media/projects/botopolis-build-{lang}', label: { tr: 'Bina tamam', en: 'Building done' } },
+        { src: 'media/projects/botopolis-city-{lang}', label: { tr: 'Şehir', en: 'City' } },
+      ],
+    },
+    links: [],
+  },
+  {
+    id: 'kevakib',
+    pid: '0x02',
+    name: 'Kevakib',
+    version: 'v0.3',
+    year: '2027',
+    platform: 'Android',
+    kind: { tr: 'Astroloji uygulaması · yakında Google Play’de', en: 'Astrology app · coming to Google Play' },
+    tagline: {
+      tr: 'Doğum haritanı gerçek gökyüzü verisiyle hesaplar, her güne sana özel bir yorum bırakır.',
+      en: 'Computes your birth chart from real sky data and leaves you a personal reading every day.',
+    },
+    desc: {
+      tr: 'Gezegen konumları Astronomy Engine ve NASA/JPL verisiyle, gökyüzü Yale yıldız kataloğuyla hesaplanır. Doğum haritası, öngörü ve ilişki uyumunun yanında kamerayla gökyüzü haritası, tarot, ay takvimi, meditasyon ve ana ekran widget’ları var. Açık ve koyu tema, Türkçe ve İngilizce. Eğlence ve kendini tanıma için; kesin kehanet iddiası yok.',
+      en: 'Planet positions come from Astronomy Engine and NASA/JPL data, the sky from the Yale star catalogue. Beside the birth chart, forecasts and compatibility there is a camera sky map, tarot, a moon calendar, meditation and home-screen widgets. Light and dark themes, Turkish and English. Made for fun and self-knowledge, with no claim to certain prophecy.',
+    },
+    facts: [
+      { v: '~8400', k: { tr: 'katalog yıldızı', en: 'catalogued stars' } },
+      { v: '~35k', k: { tr: 'yerleşim yeri', en: 'places on file' } },
+      { v: '~170', k: { tr: 'ünlüyle uyum', en: 'celebrity matches' } },
+      { v: '3', k: { tr: 'ana ekran aracı', en: 'home-screen widgets' } },
+    ],
+    stack: ['Kotlin', 'Jetpack Compose', 'Hilt', 'Glance', 'CameraX', 'Firebase'],
+    media: {
+      type: 'clips',
+      clips: [
+        { src: 'media/projects/kevakib-today', label: { tr: 'Bugün', en: 'Today' } },
+        { src: 'media/projects/kevakib-chart', label: { tr: 'Harita', en: 'Chart' } },
+        { src: 'media/projects/kevakib-explore', label: { tr: 'Keşfet', en: 'Explore' } },
+        { src: 'media/projects/kevakib-widgets-{lang}', label: { tr: 'Araçlar', en: 'Widgets' } },
+        { src: 'media/projects/kevakib-tarot', label: 'Tarot' },
+      ],
+    },
+    links: [],
+  },
+  {
+    id: 'emberwise',
+    pid: '0x03',
     name: 'Emberwise',
     version: 'v1.1',
     year: '2026',
@@ -221,7 +289,7 @@ export const projects = [
   },
   {
     id: 'oblivion',
-    pid: '0x02',
+    pid: '0x04',
     name: 'Oblivion',
     version: 'v3.1',
     year: '2026',
@@ -256,7 +324,7 @@ export const projects = [
   },
   {
     id: 'spektra',
-    pid: '0x03',
+    pid: '0x05',
     name: 'SPEKTRA',
     version: 'v2.0',
     year: '2026',
@@ -285,7 +353,7 @@ export const projects = [
   },
   {
     id: 'stockflow',
-    pid: '0x04',
+    pid: '0x06',
     name: 'StockFlow',
     version: 'v1.0',
     year: '2025—2026',
@@ -317,7 +385,7 @@ export const projects = [
   },
   {
     id: 'roseos',
-    pid: '0x05',
+    pid: '0x07',
     name: 'RoseOS',
     version: '11 Pro · 10',
     year: '2023—2026',
@@ -347,74 +415,6 @@ export const projects = [
       { label: 'Win11 LTSC Lite', url: 'https://github.com/anilg12/win11-ltsc-lite' },
       { label: 'Win10 NTLite', url: 'https://github.com/anilg12/Win10NTLiteLog' },
     ],
-  },
-  {
-    id: 'botopolis',
-    pid: '0x06',
-    name: 'Botopolis',
-    version: 'v1.0',
-    year: '2027',
-    platform: 'Android',
-    kind: { tr: '3D bulmaca oyunu · yakında Google Play’de', en: '3D puzzle game · coming to Google Play' },
-    tagline: {
-      tr: 'Robotları doğru sırayla raya gönder, blok blok kendi şehrini kur.',
-      en: 'Send the robots out in the right order and build your own city, block by block.',
-    },
-    desc: {
-      tr: 'Tek parmakla oynanan bir 3D bulmaca. Renkli blok taşıyan robotlar yarım kalmış binanın çevresindeki raya çıkar; sıra kendi rengindeyse bloğunu bırakır, değilse istasyona döner. İstasyon dolarsa bölümü kaybedersin. Tamamlanan her bina şehrine eklenir; sahilden neon merkeze beş bölge, kısa oturumlara göre tasarlandı.',
-      en: 'A one-finger 3D puzzle. Robots carrying coloured blocks ride the rail around a half-finished building; if their colour is next they drop the block, otherwise they return to the station. Let the station fill up and you lose the level. Every finished building joins your city, across five regions from the beach to a neon downtown, in short sessions.',
-    },
-    facts: [
-      { v: '100', k: { tr: 'bölüm', en: 'levels' } },
-      { v: '5', k: { tr: 'farklı bölge', en: 'distinct regions' } },
-      { v: '1', k: { tr: 'parmakla kontrol', en: 'finger to play' } },
-      { v: '2', k: { tr: 'dil · TR & EN', en: 'languages · TR & EN' } },
-    ],
-    stack: ['TypeScript', 'Three.js', 'Capacitor', 'GitHub Actions'],
-    media: {
-      type: 'clips',
-      clips: [
-        { src: 'media/projects/botopolis-play-{lang}', label: { tr: 'Oynanış', en: 'Gameplay' } },
-        { src: 'media/projects/botopolis-build-{lang}', label: { tr: 'Bina tamam', en: 'Building done' } },
-        { src: 'media/projects/botopolis-city-{lang}', label: { tr: 'Şehir', en: 'City' } },
-      ],
-    },
-    links: [],
-  },
-  {
-    id: 'kevakib',
-    pid: '0x07',
-    name: 'Kevakib',
-    version: 'v0.3',
-    year: '2027',
-    platform: 'Android',
-    kind: { tr: 'Astroloji uygulaması · yakında Google Play’de', en: 'Astrology app · coming to Google Play' },
-    tagline: {
-      tr: 'Doğum haritanı gerçek gökyüzü verisiyle hesaplar, her güne sana özel bir yorum bırakır.',
-      en: 'Computes your birth chart from real sky data and leaves you a personal reading every day.',
-    },
-    desc: {
-      tr: 'Gezegen konumları Astronomy Engine ve NASA/JPL verisiyle, gökyüzü Yale yıldız kataloğuyla hesaplanır. Doğum haritası, öngörü ve ilişki uyumunun yanında kamerayla gökyüzü haritası, tarot, ay takvimi, meditasyon ve ana ekran widget’ları var. Açık ve koyu tema, Türkçe ve İngilizce. Eğlence ve kendini tanıma için; kesin kehanet iddiası yok.',
-      en: 'Planet positions come from Astronomy Engine and NASA/JPL data, the sky from the Yale star catalogue. Beside the birth chart, forecasts and compatibility there is a camera sky map, tarot, a moon calendar, meditation and home-screen widgets. Light and dark themes, Turkish and English. Made for fun and self-knowledge, with no claim to certain prophecy.',
-    },
-    facts: [
-      { v: '~8400', k: { tr: 'katalog yıldızı', en: 'catalogued stars' } },
-      { v: '~35k', k: { tr: 'yerleşim yeri', en: 'places on file' } },
-      { v: '~170', k: { tr: 'ünlüyle uyum', en: 'celebrity matches' } },
-      { v: '3', k: { tr: 'ana ekran aracı', en: 'home-screen widgets' } },
-    ],
-    stack: ['Kotlin', 'Jetpack Compose', 'Hilt', 'Glance', 'CameraX', 'Firebase'],
-    media: {
-      type: 'clips',
-      clips: [
-        { src: 'media/projects/kevakib-today', label: { tr: 'Bugün', en: 'Today' } },
-        { src: 'media/projects/kevakib-chart', label: { tr: 'Harita', en: 'Chart' } },
-        { src: 'media/projects/kevakib-explore', label: { tr: 'Keşfet', en: 'Explore' } },
-        { src: 'media/projects/kevakib-widgets-{lang}', label: { tr: 'Araçlar', en: 'Widgets' } },
-        { src: 'media/projects/kevakib-tarot', label: 'Tarot' },
-      ],
-    },
-    links: [],
   },
   {
     id: 'planveil',
