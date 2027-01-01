@@ -407,9 +407,11 @@ export const projects = [
     media: {
       type: 'clips',
       clips: [
-        { src: 'media/projects/kevakib-widgets-{lang}', label: { tr: 'Ana ekran', en: 'Widgets' } },
+        { src: 'media/projects/kevakib-today', label: { tr: 'Bugün', en: 'Today' } },
+        { src: 'media/projects/kevakib-chart', label: { tr: 'Harita', en: 'Chart' } },
+        { src: 'media/projects/kevakib-explore', label: { tr: 'Keşfet', en: 'Explore' } },
+        { src: 'media/projects/kevakib-widgets-{lang}', label: { tr: 'Araçlar', en: 'Widgets' } },
         { src: 'media/projects/kevakib-tarot', label: 'Tarot' },
-        { src: 'media/projects/kevakib-engravings', label: { tr: 'Gravürler', en: 'Engravings' } },
       ],
     },
     links: [],
@@ -440,8 +442,9 @@ export const projects = [
     media: {
       type: 'clips',
       clips: [
-        { src: 'media/projects/planveil-scale-{lang}', label: { tr: 'Nasıl çalışır: ölçek', en: 'How it works: scale' } },
-        { src: 'media/projects/planveil-sketch-{lang}', label: { tr: 'Nasıl çalışır: çizim', en: 'How it works: sketch' } },
+        { src: 'media/projects/planveil-app', label: { tr: 'Uygulama', en: 'App' } },
+        { src: 'media/projects/planveil-scale-{lang}', label: { tr: 'Ölçek', en: 'Scale' } },
+        { src: 'media/projects/planveil-sketch-{lang}', label: { tr: 'Çizim', en: 'Sketch' } },
       ],
     },
     links: [],
