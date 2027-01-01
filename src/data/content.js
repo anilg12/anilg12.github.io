@@ -149,10 +149,10 @@ export const stack = {
       addr: '0x05',
       name: { tr: 'Uygulamalar', en: 'Applications' },
       body: {
-        tr: 'Windows ve macOS’ta yayında olan masaüstü uygulamaları: koddan kurulum dosyasına ve CI’a kadar uçtan uca.',
-        en: 'Desktop apps shipping on Windows and macOS — end to end, from the first line of code to installers and CI.',
+        tr: 'Windows ve macOS’ta yayında olan masaüstü uygulamaları; Google Play ve App Store için geliştirdiğim mobil uygulamalar ve oyunlar. Koddan kurulum dosyasına ve CI’a kadar uçtan uca.',
+        en: 'Desktop apps shipping on Windows and macOS, plus the mobile apps and games I build for Google Play and the App Store — end to end, from the first line of code to installers and CI.',
       },
-      tech: ['C++', 'Java', 'JavaFX', '.NET', 'Python'],
+      tech: ['C++', 'Java', 'JavaFX', '.NET', 'Python', 'Kotlin'],
     },
   ],
 }
@@ -347,6 +347,104 @@ export const projects = [
       { label: 'Win11 LTSC Lite', url: 'https://github.com/anilg12/win11-ltsc-lite' },
       { label: 'Win10 NTLite', url: 'https://github.com/anilg12/Win10NTLiteLog' },
     ],
+  },
+  {
+    id: 'botopolis',
+    pid: '0x06',
+    name: 'Botopolis',
+    version: 'v1.0',
+    year: '2027',
+    platform: 'Android',
+    kind: { tr: '3D bulmaca oyunu · yakında Google Play’de', en: '3D puzzle game · coming to Google Play' },
+    tagline: {
+      tr: 'Robotları doğru sırayla raya gönder, blok blok kendi şehrini kur.',
+      en: 'Send the robots out in the right order and build your own city, block by block.',
+    },
+    desc: {
+      tr: 'Tek parmakla oynanan bir 3D bulmaca. Renkli blok taşıyan robotlar yarım kalmış binanın çevresindeki raya çıkar; sıra kendi rengindeyse bloğunu bırakır, değilse istasyona döner. İstasyon dolarsa bölümü kaybedersin. Tamamlanan her bina şehrine eklenir; sahilden neon merkeze beş bölge, kısa oturumlara göre tasarlandı.',
+      en: 'A one-finger 3D puzzle. Robots carrying coloured blocks ride the rail around a half-finished building; if their colour is next they drop the block, otherwise they return to the station. Let the station fill up and you lose the level. Every finished building joins your city, across five regions from the beach to a neon downtown, in short sessions.',
+    },
+    facts: [
+      { v: '100', k: { tr: 'bölüm', en: 'levels' } },
+      { v: '5', k: { tr: 'farklı bölge', en: 'distinct regions' } },
+      { v: '1', k: { tr: 'parmakla kontrol', en: 'finger to play' } },
+      { v: '2', k: { tr: 'dil · TR & EN', en: 'languages · TR & EN' } },
+    ],
+    stack: ['TypeScript', 'Three.js', 'Capacitor', 'GitHub Actions'],
+    media: {
+      type: 'clips',
+      clips: [
+        { src: 'media/projects/botopolis-play-{lang}', label: { tr: 'Oynanış', en: 'Gameplay' } },
+        { src: 'media/projects/botopolis-build-{lang}', label: { tr: 'Bina tamam', en: 'Building done' } },
+        { src: 'media/projects/botopolis-city-{lang}', label: { tr: 'Şehir', en: 'City' } },
+      ],
+    },
+    links: [],
+  },
+  {
+    id: 'kevakib',
+    pid: '0x07',
+    name: 'Kevakib',
+    version: 'v0.3',
+    year: '2027',
+    platform: 'Android',
+    kind: { tr: 'Astroloji uygulaması · yakında Google Play’de', en: 'Astrology app · coming to Google Play' },
+    tagline: {
+      tr: 'Doğum haritanı gerçek gökyüzü verisiyle hesaplar, her güne sana özel bir yorum bırakır.',
+      en: 'Computes your birth chart from real sky data and leaves you a personal reading every day.',
+    },
+    desc: {
+      tr: 'Gezegen konumları Astronomy Engine ve NASA/JPL verisiyle, gökyüzü Yale yıldız kataloğuyla hesaplanır. Doğum haritası, öngörü ve ilişki uyumunun yanında kamerayla gökyüzü haritası, tarot, ay takvimi, meditasyon ve ana ekran widget’ları var. Açık ve koyu tema, Türkçe ve İngilizce. Eğlence ve kendini tanıma için; kesin kehanet iddiası yok.',
+      en: 'Planet positions come from Astronomy Engine and NASA/JPL data, the sky from the Yale star catalogue. Beside the birth chart, forecasts and compatibility there is a camera sky map, tarot, a moon calendar, meditation and home-screen widgets. Light and dark themes, Turkish and English. Made for fun and self-knowledge, with no claim to certain prophecy.',
+    },
+    facts: [
+      { v: '~8400', k: { tr: 'katalog yıldızı', en: 'catalogued stars' } },
+      { v: '~35k', k: { tr: 'yerleşim yeri', en: 'places on file' } },
+      { v: '~170', k: { tr: 'ünlüyle uyum', en: 'celebrity matches' } },
+      { v: '3', k: { tr: 'ana ekran aracı', en: 'home-screen widgets' } },
+    ],
+    stack: ['Kotlin', 'Jetpack Compose', 'Hilt', 'Glance', 'CameraX', 'Firebase'],
+    media: {
+      type: 'clips',
+      clips: [
+        { src: 'media/projects/kevakib-widgets-{lang}', label: { tr: 'Ana ekran', en: 'Widgets' } },
+        { src: 'media/projects/kevakib-tarot', label: 'Tarot' },
+        { src: 'media/projects/kevakib-engravings', label: { tr: 'Gravürler', en: 'Engravings' } },
+      ],
+    },
+    links: [],
+  },
+  {
+    id: 'planveil',
+    pid: '0x08',
+    name: 'Planveil',
+    version: 'v1.0',
+    year: '2027',
+    platform: 'Android',
+    kind: { tr: 'Ölçekli çizim uygulaması · yakında Google Play’de', en: 'To-scale drawing app · coming to Google Play' },
+    tagline: {
+      tr: 'Kat planının üstüne aydınger kâğıdı gibi, gerçek ölçüyle çizim yaptırır.',
+      en: 'Lets you draw over a floor plan like tracing paper, at real scale.',
+    },
+    desc: {
+      tr: 'Mimarlar, iç mimarlar ve evini yenileyenler için. Planı PDF ya da fotoğraf olarak aç, parmağınla ya da kalemle üstüne çiz. Bildiğin tek bir uzunluğu, örneğin 90 cm’lik kapıyı işaretle; gerisini uygulama hesaplar. Sonucu müşterine ya da ustana gönderebilirsin. Telefon ve tablette çalışır, kişisel veri toplamaz.',
+      en: 'For architects, interior designers and anyone renovating. Open a plan as a PDF or a photo and draw over it with a finger or a pen. Mark one length you know, say a 90 cm door, and the app works out the rest. Send the result to your client or your builder. Runs on phones and tablets and collects no personal data.',
+    },
+    facts: [
+      { v: '16', k: { tr: 'arayüz dili', en: 'interface languages' } },
+      { v: '1', k: { tr: 'bilinen ölçü yeter', en: 'known length is enough' } },
+      { v: '3', k: { tr: 'biçim · PDF, JPG, PNG', en: 'formats · PDF, JPG, PNG' } },
+      { v: '0', k: { tr: 'toplanan kişisel veri', en: 'personal data collected' } },
+    ],
+    stack: ['Kotlin', 'Jetpack Compose', 'Google Play Billing'],
+    media: {
+      type: 'clips',
+      clips: [
+        { src: 'media/projects/planveil-scale-{lang}', label: { tr: 'Nasıl çalışır: ölçek', en: 'How it works: scale' } },
+        { src: 'media/projects/planveil-sketch-{lang}', label: { tr: 'Nasıl çalışır: çizim', en: 'How it works: sketch' } },
+      ],
+    },
+    links: [],
   },
 ]
 
